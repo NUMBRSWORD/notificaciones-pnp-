@@ -3024,7 +3024,7 @@ function refrescarResumenOficio() {
   if (!$("ofConfirmarFirmantes").checked) falta.push("confirmar los firmantes actuales");
   $("ofResumen").textContent = falta.length
     ? `Falta ${falta.join(", ")}.`
-    : `Se remite: orden de sanción con ${datos.sancion}, ${datos.documentos}.`;
+    : `Se remite: Orden de Sanción con ${datos.sancion}${datos.orden_notificacion}, ${datos.documentos}.`;
   $("btnGenerarOficio").disabled = falta.length > 0;
 }
 
